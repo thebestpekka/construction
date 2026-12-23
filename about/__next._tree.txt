@@ -3,4 +3,4 @@
 :HL["/construction/_next/static/media/6b7c1e249124c789-s.p.1wuove6chewkg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"about","h":64,"c":"$Q2"}]]
-0:{"b":"AocmPY2UVrx9H1xX5MyUJ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"o6P1MykxUb3HEFFVZJpf_","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
